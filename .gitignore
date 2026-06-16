@@ -1,0 +1,62 @@
+# Keep this repository focused on the two Java modules.
+/*
+!/.gitignore
+!/README.md
+!/web-admin/
+!/web-admin/**
+!/web-app/
+!/web-app/**
+
+# IDE and local workspace files
+.idea/
+**/.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Duplicate files created by copy/download operations
+**/*(1).*
+**/* - Copy.*
+
+# Build outputs
+target/
+build/
+out/
+dist/
+*.class
+*.jar
+*.war
+
+# Dependencies and local tools
+node_modules/
+RedisInsight-v2/
+node.exe
+node-*.msi
+corepack*
+npm*
+npx*
+install_tools.bat
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+.DS_Store
+Thumbs.db
+
+# Secrets and machine-local configuration
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.yaml
+application-local.properties
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+secrets/
